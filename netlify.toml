@@ -1,0 +1,13 @@
+[build]
+  command = "npm run build"
+  publish = "build"
+
+[build.environment]
+  NODE_VERSION = "18"
+  NPM_VERSION = "9"
+  # Note: Add REACT_APP_FIREBASE_API_KEY in Netlify dashboard
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

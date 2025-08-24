@@ -118,7 +118,7 @@ export const dietPlans = {
         totalCalories: 3000
       }
     },
-    nonVegetarian: {
+    nonVegetarianWeightLoss: {
       day1: {
         breakfast: "Boiled eggs (2) + whole grain toast (400 kcal)",
         morningSnack: "Apple + 10 almonds (150 kcal)",

@@ -48,10 +48,45 @@ A modern, responsive web application for personalized diet recommendations, with
 3. Set up Firebase:
    - Create a new Firebase project at [Firebase Console](https://console.firebase.google.com/)
    - Enable Email/Password authentication in the Authentication section
-   - Create a Firestore database in test mode
-   - Update the Firebase configuration in `src/firebase.js` with your project's credentials
+   - Create a `.env` file in the project root with your Firebase API key:
+     ```
+     REACT_APP_FIREBASE_API_KEY=your_firebase_api_key
+     ```
+   - Make sure `.env` is in your `.gitignore` file to prevent exposing sensitive information
+   - Create a Firestore database and set up security rules
+- Update the Firebase configuration in `src/config/firebase.js` with your project's credentials
 
-4. Start the development server:
+4. Deployment Options:
+
+   **Option A: Firebase Hosting**
+   ```bash
+   # Install Firebase CLI if you haven't already
+   npm install -g firebase-tools
+   
+   # Login to Firebase
+   firebase login
+   
+   # Initialize Firebase Hosting
+   firebase init hosting
+   
+   # Build and deploy
+   npm run build
+   firebase deploy
+   ```
+
+   **Option B: Netlify/Vercel**
+   - Push your code to GitHub (without API keys)
+   - Import your repository in Netlify or Vercel
+   - Add environment variables in their dashboard settings
+   - Deploy automatically
+
+5. Security Best Practices:
+   - Never commit API keys or sensitive information to your repository
+   - Use environment variables for all sensitive configuration
+   - Set up proper Firebase security rules to protect your data
+   - Regularly rotate API keys, especially if they've been exposed
+
+6. Start the development server:
    ```bash
    npm start
    # or

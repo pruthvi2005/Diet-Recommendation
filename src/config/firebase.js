@@ -6,7 +6,7 @@ import { getFirestore } from 'firebase/firestore';
 import { getAnalytics, isSupported } from 'firebase/analytics';
 
 const firebaseConfig = {
-  apiKey: "AIzaSyCr8_h_pHYAuDliTG0MwYPBN_2385KYOHU",
+  apiKey: process.env.REACT_APP_FIREBASE_API_KEY,
   authDomain: "diet-recommendation-syst-973a1.firebaseapp.com",
   projectId: "diet-recommendation-syst-973a1",
   storageBucket: "diet-recommendation-syst-973a1.appspot.com",
