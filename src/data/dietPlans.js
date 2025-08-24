@@ -118,7 +118,7 @@ export const dietPlans = {
         totalCalories: 3000
       }
     },
-    nonVegetarianWeightLoss: {
+    nonVegetarian: {
       day1: {
         breakfast: "Boiled eggs (2) + whole grain toast (400 kcal)",
         morningSnack: "Apple + 10 almonds (150 kcal)",
@@ -353,6 +353,64 @@ export const dietPlans = {
         dinner: "Vegetable curry + roti (500 kcal)",
         totalCalories: 2500
       }
+    },
+    nonVegetarian: {
+      day1: {
+        breakfast: "Boiled eggs (2) + toast + milk (500 kcal)",
+        morningSnack: "Yogurt + honey (200 kcal)",
+        lunch: "Chicken curry (100g) + rice (600 kcal)",
+        eveningSnack: "Green tea + nuts (200 kcal)",
+        dinner: "Fish curry (100g) + roti (500 kcal)",
+        totalCalories: 2500
+      },
+      day2: {
+        breakfast: "Omelette (2 eggs) + oats (500 kcal)",
+        morningSnack: "Fruit smoothie (200 kcal)",
+        lunch: "Grilled chicken (100g) + chapati (600 kcal)",
+        eveningSnack: "Yogurt + seeds (200 kcal)",
+        dinner: "Prawn curry + rice (500 kcal)",
+        totalCalories: 2500
+      },
+      day3: {
+        breakfast: "Idli + scrambled eggs (2) (500 kcal)",
+        morningSnack: "Roasted peanuts (200 kcal)",
+        lunch: "Chicken soup + rice (600 kcal)",
+        eveningSnack: "Herbal tea + cucumber (200 kcal)",
+        dinner: "Egg curry (2 eggs) + roti (500 kcal)",
+        totalCalories: 2500
+      },
+      day4: {
+        breakfast: "Vegetable omelette (2 eggs) + milk (500 kcal)",
+        morningSnack: "Fruit + yogurt (200 kcal)",
+        lunch: "Chicken stew + chapati (600 kcal)",
+        eveningSnack: "Buttermilk (200 kcal)",
+        dinner: "Fish curry (100g) + brown rice (500 kcal)",
+        totalCalories: 2500
+      },
+      day5: {
+        breakfast: "Daliya + poached eggs (2) (500 kcal)",
+        morningSnack: "Green smoothie (200 kcal)",
+        lunch: "Chicken curry (100g) + rice (600 kcal)",
+        eveningSnack: "Sprouts salad (200 kcal)",
+        dinner: "Fish tikka + roti (500 kcal)",
+        totalCalories: 2500
+      },
+      day6: {
+        breakfast: "Upma + boiled eggs (2) (500 kcal)",
+        morningSnack: "Apple + almonds (200 kcal)",
+        lunch: "Chicken curry (100g) + rice (600 kcal)",
+        eveningSnack: "Yogurt (200 kcal)",
+        dinner: "Egg bhurji + chapati (500 kcal)",
+        totalCalories: 2500
+      },
+      day7: {
+          breakfast: "Oats + fruit + milk (500 kcal)",
+          morningSnack: "Seeds mix (200 kcal)",
+          lunch: "Chicken biryani (light oil) (600 kcal)",
+          eveningSnack: "Green tea (200 kcal)",
+          dinner: "Grilled fish + salad (500 kcal)",
+          totalCalories: 2500
+        }
     },
     nonVegetarian: {
       day1: {

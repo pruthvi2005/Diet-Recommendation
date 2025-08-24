@@ -4,6 +4,8 @@ import styled from 'styled-components';
 import { useAuth } from '../contexts/AuthContext';
 import { dietPlans } from '../data/dietPlans';
 
+console.log('Diet Plans imported:', dietPlans);
+
 const Container = styled.div`
   max-width: 800px;
   margin: 2rem auto;
@@ -119,6 +121,7 @@ const DietPlan = () => {
   
   // Redirect to assessment if not completed
   useEffect(() => {
+    console.log('Current userData:', userData);
     if (userData && !userData.hasCompletedAssessment) {
       navigate('/assessment');
     }
@@ -155,6 +158,8 @@ const DietPlan = () => {
   useEffect(() => {
     if (userData?.hasCompletedAssessment) {
       const plan = generateDietPlan();
+      console.log('Generated diet plan:', plan);
+      console.log('Available diet plans:', dietPlans);
       setDietPlan(plan);
       setLoading(false);
     }
@@ -179,6 +184,26 @@ const DietPlan = () => {
         <p>No diet plan available. Please complete your health assessment first.</p>
         <Button onClick={() => navigate('/assessment')}>
           Go to Health Assessment
+        </Button>
+        <Button onClick={() => {
+          // For testing purposes - set mock user data
+          const mockUserData = {
+            hasCompletedAssessment: true,
+            goal: 'gain',
+            healthStats: {
+              dailyCalories: 2500
+            }
+          };
+          setUserData(mockUserData);
+          const plan = {
+            dailyCalories: 2500,
+            userGoal: 'weightGain',
+            dietPlans: dietPlans.weightGain
+          };
+          setDietPlan(plan);
+          setLoading(false);
+        }} style={{ marginLeft: '10px' }}>
+          Test Diet Plan
         </Button>
       </Container>
     );

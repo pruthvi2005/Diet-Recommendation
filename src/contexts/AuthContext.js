@@ -1,5 +1,5 @@
 import { createContext, useContext, useEffect, useState } from 'react';
-import { auth, db } from '../config/firebase';
+import { auth, db } from '../config/firebase.js';
 import { 
   createUserWithEmailAndPassword, 
   signInWithEmailAndPassword, 
